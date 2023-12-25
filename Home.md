@@ -1,1 +1,1 @@
-Welcome to the Inamoto.github.io wiki!
+こんにちは稲本倖詞朗です。
